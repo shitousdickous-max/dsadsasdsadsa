@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "fpaysimulator",
+  "version": "${version}",
+  "name": "FPay Simulator",
+  "description": "Local-only simulated payment and balance commands. Does not send server payments or alter real balances.",
+  "environment": "client",
+  "entrypoints": { "client": ["com.example.fpay.FPaySimulator"] },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
